@@ -87,6 +87,127 @@
 									<thead>
 										<tr>
 											<th scope="col" colspan="3" class="tablural-table-title">
+												<h3>FALL 2026 CALENDAR</h3>
+												<h4>Seminars are held at JBEB-BE-330 (Jack Baskin Engineering Building) every Friday, 13:00-14:00 PT. Zoom participation is also available.</h4>
+											</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<th scope="row" width="200px">Date</th>
+											<th scope="row" width="200px">Speaker</th>
+											<th scope="row">Title and Abstract</th>
+										</tr>
+									<tr>
+										<td rowspan="1">11/27/2026</td>
+										<td>
+											Sachin Kumar Singh
+											<br>
+											(Postdoc at UC Davis)<br>
+											<br>
+										</td>
+										<td>
+											Security and Privacy on the Modern Internet<br>
+											<div class="more-info closed">
+												<div class="more-info-content">
+														Security and privacy on today’s Internet are no longer uniform properties of a website or protocol, they are shaped by context. The protections users receive depend on where they connect from, which infrastructure replica serves them, and which jurisdictions govern the underlying services. In this talk, I show how these hidden sources of variability create uneven and sometimes weaker protections in practice, and how measurement-driven methods can make those gaps visible and actionable. I will present two threads of my research. First, I will show how geo-distributed deployments create inconsistencies in TLS configurations across replicas, opening downgrade opportunities that are invisible from a single vantage point, and introduce TLS-DELTA, a tool for identifying these risks at scale. Second, I will present tools for understanding where web tracking data actually goes across borders, including a server-validation framework for verifying tracker-server location and Gamma, a portable platform that enables measurements from real users in diverse regions. Together, these studies reveal that security and privacy protections are uneven, context-dependent, and often opaque.<br><br>
+														<b>Bio:</b> Sachin Kumar Singh is a Postdoctoral Researcher at the University of California, Davis, specializing in computer security, privacy, and Internet measurement. He earned his Ph.D. in Computer Science from the University of Utah. His research focuses on understanding Internet security and privacy challenges through large-scale data-driven measurements.
+												</div>
+												<div class="more-info-toggle">﹀</div>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td rowspan="1">11/20/2026</td>
+										<td>
+											Ramon Torres
+											<br>
+											(UCSC; ACM CCS 2026 practice talk on behalf of lead author Mohamed Dawoud)<br>
+											<br>
+										</td>
+										<td>
+											PrivAudit: A Dual-Lens Auditing Framework for Website Privacy Practices under the CCPA<br>
+											<div class="more-info closed">
+												<div class="more-info-content">
+														Five years after the enforcement of the California Consumer Privacy Act (CCPA), understanding how website privacy practices evolve at scale in response to regulation remains a key challenge for both researchers and regulators. Prior work and regulatory efforts have focused on manual and case-specific enforcement, but there remain no scalable approaches to systematically audit two key user-facing facets of websites that are crucial signals for the CCPA: privacy disclosures and front-end user tracking behavior.<br><br>
+														In this paper, we present PrivAudit, an automated auditing framework that adopts a dual-lens approach to capture: (1) privacy disclosures through large language model-based analysis of privacy policies grounded in CCPA provisions, and (2) user-observable data collection behavior through automated browser measurements of cookie writes under diverse privacy configurations. We apply PrivAudit to 998 websites and report two broad findings. The law is associated with stronger privacy disclosures: CCPA-subject policies are more likely to disclose opt-out mechanisms, data-sharing practices, and user rights. On the other hand, cookie-based tracking remains pervasive, with both CCPA-subject and not-subject websites setting a total of 6,392 targeting cookies, 49% of which are third-party writes. Moreover, cookies show limited-to-moderate responsiveness to privacy signals and consent choices, even when websites claim to honor them in their disclosures.<br><br>
+														Our results highlight the need for multi-layered and scalable auditing approaches that combine policy analysis with behavioral evidence. PrivAudit can support these auditing workflows at scale by generating actionable signals and patterns for further manual review. We open-source PrivAudit and are engaging with regulators to support auditing in practice.
+												</div>
+												<div class="more-info-toggle">﹀</div>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td rowspan="1">10/23/2026</td>
+										<td>
+											Ryan Sangha
+											<br>
+											(UCSC Alumnus; ACM CCS 2026 practice talk)<br>
+											<br>
+										</td>
+										<td>
+											Evaluating Practical Enumeration and Blocking Attacks on the Snowflake Circumvention System<br>
+											<div class="more-info closed">
+												<div class="more-info-content">
+														Proxy-based Internet censorship circumvention tools like Snowflake rely on large, dynamic pools of third-party proxies to resist IP-based blocking. We focus on two assumptions underpinning the security of Snowflake: that adversaries cannot easily enumerate proxy IPs, and that blocking those proxies would incur unacceptable collateral damage. In this paper, we test these assumptions by studying practical enumeration and blocking attacks against Snowflake conducted by malicious clients.<br><br>
+														We combine bounded, ethical real-world measurements with large-scale simulation to evaluate both present-day enumeration and blocking risk and broader attacker capabilities. Over 48 days of real-world measurements from May–June 2025, our attack enumerated over 21,000 unique proxy IP addresses belonging to almost 1,000 ASes. Despite this high number, we find that proxy churn limits the overall effectiveness of enumeration over time, and reduces the impact on clients of individual proxy addresses being blocked. However, at the network level, blocking the top 1% of observed Autonomous Systems blocks more than 30% of observed Snowflakes while affecting 0% of Tranco Top 100 domains and ~2.5% of Top 1M domains. We discover that the broker's load-aware matching reveals stable, high-capacity proxies and networks that contribute disproportionately to system connectivity early, especially during periods of elevated demand, such as the censorship event in Iran in June 2025. In simulation, increasing attacker scale sharply improves both enumeration and blocking success, while higher proxy churn significantly reduces blocking effectiveness. We conclude by discussing and evaluating practical mitigations, some of which have been integrated into Snowflake.
+												</div>
+												<div class="more-info-toggle">﹀</div>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td rowspan="1">10/16/2026</td>
+										<td>
+											Smirity Kaushik
+											<br>
+											(Postdoc at George Washington University)<br>
+											<br>
+										</td>
+										<td>
+											Privacy, Trust, and Safety in Online Platforms: Human-centered Insights and Governance Gaps<br>
+											<div class="more-info closed">
+												<div class="more-info-content">
+														Online platforms increasingly shape how people communicate and access information, while also exposing them to evolving privacy, security, and safety risks. These risks take many forms, from privacy-invasive targeted advertising and online scams to manipulative Generative AI content. Yet these risks do not emerge or affect people in isolation. They are shaped by users’ social and cultural contexts, platform ecosystems, and the policies that govern them. What can we learn about users’ privacy and safety on online platforms when we consider these interconnected social, technical, and governance factors together?<br><br>
+														In this talk, I draw on three studies to examine how contextual norms, platform affordances, and governance shape users’ privacy and safety online. First, I examine how users' privacy perceptions of targeted advertising vary globally across the United States and South Asia, and the role of contextual norms in shaping those perceptions. Second, I study user-reported scams on TikTok to understand how platform affordances contribute to online harms and how users respond collectively. Third, I analyze how social media platforms, foundation AI model labs, and advertising services govern manipulative and synthetic content, with particular attention to gaps in protections for young adults. Together, these studies motivate my broader research agenda on designing and governing online platforms in ways that are more context-sensitive, accountable, and protective of users’ privacy and safety.<br><br>
+														<b>Bio:</b> Dr. Smirity Kaushik (she/her) is a Postdoctoral Researcher in the Department of Computer Science at the George Washington University, where she works at the intersection of human-centered security and privacy, tech policy, and AI safety. She completed her Ph.D. in Information Sciences from the University of Illinois Urbana-Champaign. Broadly, her work examines how technology, policy, and contextual norms shape people’s online security, privacy, trust, and safety. Her work appears in leading venues in information and computer science, including IEEE S&amp;P, SOUPS, ACM CCS, ACM CHI, and HICSS. Her research has been recognized with the John Karat Usable Privacy and Security Student Research Award (2026) and two SOUPS–IAPP Privacy Awards. She has served as co-principal investigator on projects supported by a Meta Research Grant (2022) and a Google Academic Research Award (2024).
+												</div>
+												<div class="more-info-toggle">﹀</div>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td rowspan="1">10/09/2026</td>
+										<td>
+											Shiyi Ling
+											<br>
+											(Ph.D. Student at UCSC)<br>
+											<br>
+										</td>
+										<td>
+											One-Prompt Censorship Evasion via Generative Diffusion Models<br>
+											<div class="more-info closed">
+												<div class="more-info-content">
+														The escalating arms race between Internet censorship and evasion has driven censors to evolve from static rule-based filtering to sophisticated deep learning-based traffic analysis. While recent automated evasion tools have attempted to counter this by leveraging stochastic search and programmable heuristics, they continue to suffer from insufficient evasion robustness across diverse censorship modalities and poor usability due to complex, mechanism-specific configurations that require manual fitness tuning or domain-specific languages. In this paper, we propose a paradigm shift that reframes censorship evasion as a semantic image-to-image editing task, allowing users to execute it with a single prompt. We introduce FlowPaint, a novel generative framework that adapts large pretrained diffusion models to automatically reshape censored traffic into benign patterns. FlowPaint utilizes an instruction-tuned diffusion architecture to perform semantic editing on network flows. Evaluations against both industrial-grade rule-based middleboxes and learning-based classifiers demonstrate that FlowPaint outperforms existing censorship evasion baselines, enabling users to counter diverse censorship paradigms solely by varying natural language instructions.
+												</div>
+												<div class="more-info-toggle">﹀</div>
+											</div>
+										</td>
+									</tr>
+									</tbody>
+								</table>
+							</div>
+							<small>Organizers for Fall 2026: <a href="https://mavrogiannakisap.github.io/" target="_blank">Apostolos Mavrogiannakis</a>, e-mail: amavrogi at ucsc dot edu; <a href="https://ramakrishnansr.com/" target="_blank">Ram Sundara Raman</a>, e-mail: ram at ucsc dot edu; <a href="https://www.idemertzis.com" target="_blank">Ioannis Demertzis</a>, e-mail: idemertz at ucsc dot edu; </small>
+						</div>
+					</div>
+
+					<div class="col-12">
+						<div class="tablural-section">
+							<div class="table-responsive">
+								<table class="table table-bordered table-striped tablural-table">
+									<thead>
+										<tr>
+											<th scope="col" colspan="3" class="tablural-table-title">
 												<h3>SPRING 2026 CALENDAR</h3>
 												<h4>Seminars are held at E2-280 every Wednesday, 13:00-14:00 PT.</h4>
 											</th>
@@ -980,7 +1101,7 @@ In Mitigator, we answer the question: Can users be guaranteed that their sensiti
 									<thead>
 										<tr>
 											<th scope="col" colspan="3" class="tablural-table-title">
-												<h3>FALL 2025 CALENDAR</h3>
+												<h3>FALL 2024 CALENDAR</h3>
 												<h4>Seminars are held at E2-506 every Tuesday, 15:30-16:30 PT.</h4>
 											</th>
 										</tr>
@@ -1169,7 +1290,7 @@ In Mitigator, we answer the question: Can users be guaranteed that their sensiti
 									</tbody>
 								</table>
 							</div>
-							<small>Organizers for Fall 2025: <a href="https://apostolosma.github.io" target="_blank">Apostolos Mavrogiannakis</a>, e-mail: amavrogi at ucsc dot edu; <a href="https://users.soe.ucsc.edu/~alacarde/" target="_blank">Alvaro Cardenas</a>, e-mail: alacarde at ucsc dot edu; </small>
+							<small>Organizers for Fall 2024: <a href="https://apostolosma.github.io" target="_blank">Apostolos Mavrogiannakis</a>, e-mail: amavrogi at ucsc dot edu; <a href="https://users.soe.ucsc.edu/~alacarde/" target="_blank">Alvaro Cardenas</a>, e-mail: alacarde at ucsc dot edu; </small>
 						</div>
 					</div>
 					
